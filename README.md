@@ -2,6 +2,8 @@
 
 A beginner-friendly college project built with **HTML, CSS, JavaScript, Python Flask, and SQLite**.
 
+link🔗: https://medicine-reminder-3.onrender.com
+
 ## Features
 
 - Manual medicine entry
